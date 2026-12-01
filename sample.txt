@@ -1,5 +1,5 @@
 sample
 プッシュの確認
-Pullの確認
+Pullの確認の確認
 Fetchの確認
 フェッチの確認
